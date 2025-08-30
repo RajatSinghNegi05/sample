@@ -1,0 +1,122 @@
+/* Outer section — same as about-section */
+.projects-section {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f8;
+  padding: 50px 0;
+}
+
+/* Inner box — same as about-box */
+.projects-box {
+  background: white;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  max-width: 1100px;
+  width: 90%;
+  padding: 40px;
+}
+
+/* Title */
+.projects-box h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+/* Project row structure */
+.project-row {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.project-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Project image style like about-img img */
+.project-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.project-image img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+
+}
+
+/* Project info style like about-text */
+.project-info {
+  flex: 1;
+  line-height: 1.8;
+}
+.project-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.project-info p {
+  font-size: 1.05rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+.tech-stack {
+  margin-bottom: 15px;
+}
+.tech {
+  display: inline-block;
+  padding: 5px 10px;
+  margin: 4px;
+  background: #f4f4f8;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+/* Buttons like about social links */
+.project-links {
+  display: flex;
+  gap: 15px;
+}
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  background: #007bff;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  background: #0056b3;
+}
+.btn.github {
+  background: #24292e;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn.github:hover {
+  background: #000;
+}
+
+/* Responsive — same approach as about page */
+@media (max-width: 768px) {
+  .project-row {
+    flex-direction: column;
+    text-align: center;
+  }
+  .project-row.reverse {
+    flex-direction: column;
+  }
+  .project-image img {
+    max-width: 300px;
+  }
+}
